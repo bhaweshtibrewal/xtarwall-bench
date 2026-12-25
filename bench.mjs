@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Xtarwall — public SAMPLE benchmark (5 of 179 proven attack types).
+// Xtarwall — public SAMPLE benchmark (5 of 200 proven attack types (201 scripted exploits)).
 //
 //   node bench.mjs
 //
@@ -9,7 +9,7 @@
 // twin — that is the "no exploit, no alert" promise: FP (false positives) must be 0.
 //
 // This is a PUBLIC SAMPLE so anyone can check the method is real. The full suite proves
-// 179 attack types (0 false alarms) and 713 filter-bypass variants, and stays private.
+// 200 attack types (0 false alarms) and 713 filter-bypass variants, and stays private.
 // See xtarwall.com. Nothing here is weaponised beyond five textbook web flaws.
 import { startDemoApp } from "./app.mjs";
 
@@ -55,9 +55,9 @@ for (const c of CASES) {
 }
 
 const L = "=".repeat(68);
-console.log(`\nXtarwall — public sample benchmark (5 of 179 proven attack types)\n${L}`);
+console.log(`\nXtarwall — public sample benchmark (5 of 200 proven attack types (201 scripted exploits))\n${L}`);
 for (const r of rows) console.log(`  ${r.vuln && !r.safe ? "OK " : "XX "} ${r.id.padEnd(12)} ${r.cls.padEnd(34)} ${r.vuln ? "proven" : "FAILED"}${r.safe ? " · SAFE TWIN LEAKED" : ""}`);
 console.log(L);
 console.log(`  proven ${tp}/${CASES.length}   false positives ${fp}   (FP must be 0 — "no exploit, no alert")`);
-console.log(`  full private suite: 179 proven attack types · 0 false alarms · 713 variants — xtarwall.com\n`);
+console.log(`  full private suite: 200 proven attack types (201 scripted exploits) · 0 false alarms · 713 variants — xtarwall.com\n`);
 if (tp !== CASES.length || fp !== 0) process.exitCode = 1;
