@@ -26,7 +26,7 @@ You'll see five textbook web attacks **proven** — each one actually broke the 
 - **It's a sample.** Five well-known flaws, so you can see the approach is real: we only ever call a
   flaw *proven* when a proof-of-concept actually broke the target, and never on the fixed version.
   That's the **"no exploit, no alert"** rule — **zero false positives**.
-- **The full suite is private.** Xtarwall proves **200 attack types** (201 scripted exploits) (0 false alarms) and **713**
+- **The full suite is private.** Xtarwall proves **200 attack types** · **201 scripted exploits** (0 false alarms) and **713**
   filter-bypass variants across a much larger, money-logic-focused catalogue. Those exploits are not
   published. This demo exposes nothing beyond five textbook examples.
 

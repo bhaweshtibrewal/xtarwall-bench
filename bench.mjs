@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Xtarwall — public SAMPLE benchmark (5 of 200 proven attack types (201 scripted exploits)).
+// Xtarwall — public SAMPLE benchmark (5 of 200 proven attack types).
 //
 //   node bench.mjs
 //
@@ -55,7 +55,7 @@ for (const c of CASES) {
 }
 
 const L = "=".repeat(68);
-console.log(`\nXtarwall — public sample benchmark (5 of 200 proven attack types (201 scripted exploits))\n${L}`);
+console.log(`\nXtarwall — public sample benchmark (5 of 200 proven attack types)\n${L}`);
 for (const r of rows) console.log(`  ${r.vuln && !r.safe ? "OK " : "XX "} ${r.id.padEnd(12)} ${r.cls.padEnd(34)} ${r.vuln ? "proven" : "FAILED"}${r.safe ? " · SAFE TWIN LEAKED" : ""}`);
 console.log(L);
 console.log(`  proven ${tp}/${CASES.length}   false positives ${fp}   (FP must be 0 — "no exploit, no alert")`);
